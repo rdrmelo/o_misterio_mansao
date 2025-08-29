@@ -1,0 +1,27 @@
+{
+  "name": "rpg-mansao-abandonada",
+  "version": "1.0.0",
+  "description": "Jogo RPG de aventura - O Mistério da Mansão Abandonada",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "rpg",
+    "adventure",
+    "game",
+    "javascript",
+    "poo"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "dependencies": {
+    "bycontract": "^2.0.0",
+    "prompt-sync": "^4.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
